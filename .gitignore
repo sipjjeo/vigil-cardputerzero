@@ -1,0 +1,13 @@
+# build outputs & local artifacts
+/build/
+/build_*.log
+/shots/
+/ref/
+/tools/node_modules/
+/tools/__pycache__/
+__pycache__/
+*.pyc
+*.o
+
+# dependency build directory (rebuild with tools/build_mbedtls.sh)
+/third_party/mbedtls-build-aarch64/
